@@ -11,19 +11,13 @@ DOMAIN-SUFFIX,cursor.sh
 # ======= EAlyce ========
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.developer.meta.com
-DOMAIN,ai.google.dev
-DOMAIN,aicode.googleapis.com
-DOMAIN,aida.googleapis.com
-DOMAIN,aisandbox-pa.googleapis.com
-DOMAIN,alkalicore-pa.clients6.google.com
-DOMAIN,alkalimakersuite-pa.clients6.google.com
+
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,antigravity-pa.googleapis.com
+
 DOMAIN,antigravity-unleash.goog
-DOMAIN,antigravity.google
-DOMAIN,antigravity.googleapis.com
+
 DOMAIN,api.cloudflare.com
 DOMAIN,api.github.com
 DOMAIN,api.jetbrains.ai
@@ -386,7 +380,7 @@ DOMAIN-SUFFIX,sso.amazonaws.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,stitch.withgoogle.com
+
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
